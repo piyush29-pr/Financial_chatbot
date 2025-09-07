@@ -1,0 +1,91 @@
+company,year,metric,value
+Apple,2022,Total Revenue,394328.0
+Apple,2023,Total Revenue,383285.0
+Apple,2024,Total Revenue,391035.0
+Microsoft,2022,Total Revenue,198270.0
+Microsoft,2023,Total Revenue,211915.0
+Microsoft,2024,Total Revenue,245122.0
+Tesla,2022,Total Revenue,81462.0
+Tesla,2023,Total Revenue,96773.0
+Tesla,2024,Total Revenue,97690.0
+Apple,2022,Net Income,99803.0
+Apple,2023,Net Income,96995.0
+Apple,2024,Net Income,93736.0
+Microsoft,2022,Net Income,72738.0
+Microsoft,2023,Net Income,72361.0
+Microsoft,2024,Net Income,88136.0
+Tesla,2022,Net Income,12556.0
+Tesla,2023,Net Income,14997.0
+Tesla,2024,Net Income,7091.0
+Apple,2022,Total Assets,352755.0
+Apple,2023,Total Assets,352583.0
+Apple,2024,Total Assets,364980.0
+Microsoft,2022,Total Assets,364840.0
+Microsoft,2023,Total Assets,411976.0
+Microsoft,2024,Total Assets,512163.0
+Tesla,2022,Total Assets,82338.0
+Tesla,2023,Total Assets,106618.0
+Tesla,2024,Total Assets,122070.0
+Apple,2022,Total Liabilities,153982.0
+Apple,2023,Total Liabilities,290437.0
+Apple,2024,Total Liabilities,308030.0
+Microsoft,2022,Total Liabilities,198298.0
+Microsoft,2023,Total Liabilities,205753.0
+Microsoft,2024,Total Liabilities,243686.0
+Tesla,2022,Total Liabilities,36440.0
+Tesla,2023,Total Liabilities,44309.0
+Tesla,2024,Total Liabilities,48309.0
+Apple,2022,Cash Flow from Operating Activities,122151.0
+Apple,2023,Cash Flow from Operating Activities,122151.0
+Apple,2024,Cash Flow from Operating Activities,110543.0
+Microsoft,2022,Cash Flow from Operating Activities,89035.0
+Microsoft,2023,Cash Flow from Operating Activities,87582.0
+Microsoft,2024,Cash Flow from Operating Activities,118548.0
+Tesla,2022,Cash Flow from Operating Activities,14724.0
+Tesla,2023,Cash Flow from Operating Activities,13526.0
+Tesla,2024,Cash Flow from Operating Activities,14923.0
+Apple,2022,Revenue Growth (%),
+Apple,2023,Revenue Growth (%),-2.800460530319937
+Apple,2024,Revenue Growth (%),2.021994077514111
+Microsoft,2022,Revenue Growth (%),
+Microsoft,2023,Revenue Growth (%),6.8820295556564215
+Microsoft,2024,Revenue Growth (%),15.66996201307127
+Tesla,2022,Revenue Growth (%),
+Tesla,2023,Revenue Growth (%),18.79526650462793
+Tesla,2024,Revenue Growth (%),0.9475783534663496
+Apple,2022,Net Income Growth (%),
+Apple,2023,Net Income Growth (%),-2.813542679077785
+Apple,2024,Net Income Growth (%),-3.359967008608689
+Microsoft,2022,Net Income Growth (%),
+Microsoft,2023,Net Income Growth (%),-0.5182985509637361
+Microsoft,2024,Net Income Growth (%),21.800417351888445
+Tesla,2022,Net Income Growth (%),
+Tesla,2023,Net Income Growth (%),19.44090474673463
+Tesla,2024,Net Income Growth (%),-52.717210108688406
+Apple,2022,Assets Growth (%),
+Apple,2023,Assets Growth (%),-0.0487590537341819
+Apple,2024,Assets Growth (%),3.516051539637477
+Microsoft,2022,Assets Growth (%),
+Microsoft,2023,Assets Growth (%),12.919636004824042
+Microsoft,2024,Assets Growth (%),24.318649630075527
+Tesla,2022,Assets Growth (%),
+Tesla,2023,Assets Growth (%),29.488207146153652
+Tesla,2024,Assets Growth (%),14.492862368455617
+Apple,2022,Liabilities Growth (%),
+Apple,2023,Liabilities Growth (%),88.61750074684053
+Apple,2024,Liabilities Growth (%),6.057423813081675
+Microsoft,2022,Liabilities Growth (%),
+Microsoft,2023,Liabilities Growth (%),3.759493287879856
+Microsoft,2024,Liabilities Growth (%),18.43618319052456
+Tesla,2022,Liabilities Growth (%),
+Tesla,2023,Liabilities Growth (%),21.594401756311758
+Tesla,2024,Liabilities Growth (%),9.027511340811124
+Apple,2022,Cash Flow Growth (%),
+Apple,2023,Cash Flow Growth (%),0.0
+Apple,2024,Cash Flow Growth (%),-9.502992198180936
+Microsoft,2022,Cash Flow Growth (%),
+Microsoft,2023,Cash Flow Growth (%),-1.6319424945246297
+Microsoft,2024,Cash Flow Growth (%),35.356580119202576
+Tesla,2022,Cash Flow Growth (%),
+Tesla,2023,Cash Flow Growth (%),-8.136375984786747
+Tesla,2024,Cash Flow Growth (%),10.328256690817694
